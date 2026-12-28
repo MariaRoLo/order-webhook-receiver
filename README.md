@@ -1,9 +1,7 @@
 # Order Webhook Receiver
 
-**Live demo:** https://order-webhook-receiver.onrender.com (free tier — sleeps after
-15 min idle, first request after that takes ~30-50s to wake up). POST a signed
-webhook to `/webhooks/orders` per the example below, then GET
-`/api/orders/{orderId}/events` to see it stored.
+**Try it in your browser:** https://mariarolo.github.io has a simulation of this receiver.
+Sign an order event, send it twice or change it after signing, and see the answer.
 
 ![signed webhook accepted, retried (deduped), rejected on bad signature](docs/demo.gif)
 
